@@ -1,0 +1,1 @@
+{"targets": ["swap"], "passes": [{"name": "umbral:bw_warp", "intarget": "minecraft:main", "outtarget": "swap", "uniforms": [{"name": "Strength", "values": [1.0]}]}, {"name": "blit", "intarget": "swap", "outtarget": "minecraft:main"}]}
